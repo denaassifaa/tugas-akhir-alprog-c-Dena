@@ -56,4 +56,4 @@ Catatan Proses Pengembangan (docs/catatan-proses.md)
 Pernyataan Penggunaan AI (docs/penggunaan-ai.md)
 
 ## 5. Video Presentasi dan Demonstrasi
-- **Tautan Video Presentasi :** (https://youtu.be/peJ0TqR7X_I?si=Hno3ns1dxvgVDcJk)
+- **Tautan Video Presentasi:** [Tonton Video Presentasi di Sini](https://youtu.be/peJ0TqR7X_I?si=Hno3ns1dxvgVDcJk)
