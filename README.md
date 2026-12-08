@@ -43,17 +43,27 @@ Program ini mengimplementasikan konsep dasar pemrograman C secara terintegrasi d
 
 ### Perintah Kompilasi
 Buka terminal pada direktori utama repositori (`tugas-akhir-alprog-c-Dena`), lalu jalankan perintah berikut:
-```bash
-gcc src/main.c -o main
+Cara Menjalankan
+Pada Windows (PowerShell / CMD): .\main.exe
 
-## 4. 4. Dokumentasi Proyek
+Pada Linux / macOS: ./main
+
+## 4. Dokumentasi Proyek
 Seluruh dokumen analisis, rancangan, pengujian, dan catatan pengembangan tersedia di dalam folder docs/:
-Usulan Masalah (docs/usulan-masalah.md)
-Rancangan Program & Flowchart (docs/rancangan.md)
-Laporan Akhir (docs/laporan.md)
-Dokumentasi Pengujian (docs/pengujian.md)
-Catatan Proses Pengembangan (docs/catatan-proses.md)
-Pernyataan Penggunaan AI (docs/penggunaan-ai.md)
+- [**Usulan Masalah**](docs/usulan-masalah.md)
+- [**Rancangan Program & Pseudo code**](docs/rancangan.md)
+- [**Laporan Akhir**](docs/laporan.md)
+- [**Dokumentasi Pengujian**](docs/pengujian.md)
+- [**Catatan Proses Pengembangan**](docs/catatan-proses.md)
+- [**Pernyataan Penggunaan AI**](docs/penggunaan-ai.md)
 
 ## 5. Video Presentasi dan Demonstrasi
-- **Tautan Video Presentasi:** [Tonton Video Presentasi di Sini](https://youtu.be/peJ0TqR7X_I?si=Hno3ns1dxvgVDcJk)
+- **Tautan Video Presentasi:** [Tonton Video Presentasi di Sini](https://youtu.be/peJ0TqR7X_I?si=Hno3ns1dxvgVDcJk) 
+
+## 6. Keterbatasan dan Sumber Pustaka
+Keterbatasan
+Data tidak tersimpan secara permanen setelah program ditutup karena belum menggunakan operasi berkas (file handling).
+Pencarian nama produk menggunakan pencocokan teks sederhana sesuai input pengguna.
+Sumber Pustaka dan Referensi
+Pustaka standar bahasa C (<stdio.h>, <string.h>, <stdlib.h>)
+Tidak menggunakan pustaka pengurutan atau pencarian bawaan (*qsort/bsearch*); seluruh algoritma *sorting* dan *searching* diimplementasikan secara mandiri.
