@@ -7,7 +7,7 @@
 ---
 
 ## 1. Analisis Masalah dan Bukti Empathize
-Pengguna kosmetik harian—khususnya mahasiswi—sering memiliki beberapa produk makeup dari berbagai kategori (seperti lipstik, *cushion/base makeup*, *blush*, maskara, dan produk alis) yang disimpan bersamaan. Seiring bertambahnya produk makeup, pengelolaan menjadi sulit dipantau dan tak jarang pengguna bisa membeli produk yang sama. Masalah lain yaitu tanggal kedaluwarsa (*expired date*) pada kemasan kecil sering kali pudar, terlepas, atau lupa dicatat. Akibatnya, pengguna kesulitan memantau produk mana yang harus segera dihabiskan dan berisiko memakai kosmetik yang sudah melewati batas kedaluwarsa, yang dapat menyebabkan iritasi kulit.
+Masalah ini berasal dari kesulitan pengguna kosmetik harian—khususnya mahasiswi—sering memiliki beberapa produk makeup dari berbagai kategori yang disimpan bersamaan. Seiring bertambahnya produk makeup, pengelolaan menjadi sulit dipantau dan tak jarang pengguna bisa membeli produk yang sama. Masalah lain yaitu tanggal kedaluwarsa (*expired date*) pada kemasan kecil sering kali pudar, terlepas, atau lupa dicatat. Akibatnya, pengguna kesulitan memantau produk mana yang harus segera dihabiskan dan berisiko memakai kosmetik yang sudah melewati batas kedaluwarsa, yang dapat menyebabkan iritasi kulit.
 
 Berdasarkan pengamatan dan pengalaman pribadi pada November 2026, ditemukan ada produk lipstik yang jarang dipakai ternyata telah melewati masa kedaluwarsa tanpa disadari, serta kesulitan menyortir satu per satu kemasan fisik saat terburu-buru yang membutuhkan waktu lama.
 

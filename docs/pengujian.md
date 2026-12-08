@@ -6,20 +6,11 @@
 ---
 
 ## 1. Data Contoh Simulasi untuk Pengujian & Demonstrasi
-Program dimulai dalam kondisi penyimpanan kosong (`jumlahProduk = 0`) agar skenario kondisi belum ada data dapat langsung diuji. Pengujian alur normal dan demonstrasi fitur, diinputkan secara manual 5 data contoh produk makeup berikut:
-
-| No | Nama Produk | Kategori | Tanggal Beli | Tanggal Expired |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | Wardah Colorfit Velvet Matte Lip Mousse | Lipstik | `05/2025` | `04/2026` |
-| 2 | Somethinc Copy Paste Breathable Cushion | Base makeup | `02/2026` | `02/2027` |
-| 3 | Emina Cheeklit Pressed Blush | Blush | `08/2026` | `08/2028` |
-| 4 | Maybelline Sky High Waterproof Mascara | Mascara | `01/2026` | `01/2027` |
-| 5 | FOCALLURE Eyebrow Cream | Alis | `09/2026` | `Belum diketahui` |
-
+Program dimulai dalam kondisi menyimpan 20 data produk makeup. Pengujian alur normal dan demonstrasi fitur, dimulai dari pengujian pada setiap menu dan berakhir pada pengujian menu terakhir yaitu `Hapus Makeup`
 ---
 
 ## 2. Tabel Hasil Pengujian Program
-Pengujian dilakukan pada terminal Windows PowerShell menggunakan compiler GCC (`gcc src/main.c -o src/main`) dengan acuan waktu sistem bulan Desember 2026:
+Pengujian dilakukan pada terminal Windows PowerShell menggunakan compiler GCC dengan acuan waktu sistem bulan Desember 2026:
 
 | No. | Skenario / Input | Hasil Diharapkan | Hasil Aktual | Status | Catatan |
 | :--- | :--- | :--- | :--- | :--- | :--- |
